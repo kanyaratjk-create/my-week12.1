@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Core files configuration
+#
+# 1. Configure git to treat the workspace as UTF-8
+.gitattributes text=auto
+
+# 2. Set the default branch name
+hook config branch.name main
